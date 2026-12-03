@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <!-- Makes the page scale properly on phones and tablets -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio website of Poorvi Badgujar - Lab 3">
+  <title>Poorvi Badgujar | Portfolio</title>
+
+  <!-- Poppins font from Google Fonts (falls back to Arial if offline) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Our own stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body id="top">
+
+  <!-- ================= HEADER / NAVBAR ================= -->
+  <header class="header">
+    <div class="header-inner">
+      <a href="#top" class="logo">My Portfolio</a>
+      <nav class="nav">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ================= HERO SECTION ================= -->
+    <section class="hero">
+      <div class="hero-text">
+        <h1 class="hero-hi">Hi, I am</h1>
+        <h2 class="hero-name">Poorvi Badgujar</h2>
+        <!-- This text changes colour using a CSS animation -->
+        <p class="hero-role">Full Stack Developer</p>
+        <p class="hero-desc">Building modern web applications with the MERN stack.</p>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn">View My Work</a>
+          <a href="#contact" class="btn btn-outline">Contact Me</a>
+        </div>
+      </div>
+
+      <div class="hero-image">
+        <img src="images/profile.jpg" alt="Profile photo of Poorvi Badgujar">
+      </div>
+    </section>
+
+    <!-- ================= ABOUT SECTION ================= -->
+    <section class="section" id="about">
+      <h2 class="section-title">About Me</h2>
+      <p class="about-text">
+        Hello! My name is Poorvi Badgujar, and I am a BCA first year student currently
+        learning web development. This is my portfolio website where I showcase my passion
+        for creating interactive and responsive web pages. I am deeply interested in
+        technology and coding, I love exploring new skills every day, and I always aim to
+        improve my knowledge in the field of web development.
+      </p>
+      <p class="about-text">
+        With a hardworking and consistent mindset, I am determined to grow as a developer
+        and build creative projects that make a real impact.
+      </p>
+
+      <!-- Quick facts shown in a responsive grid -->
+      <div class="facts-grid">
+        <div class="fact">
+          <h3>Education</h3>
+          <p>BCA, First Year</p>
+        </div>
+        <div class="fact">
+          <h3>Interests</h3>
+          <p>Web Design, Coding, Problem Solving</p>
+        </div>
+        <div class="fact">
+          <h3>Goal</h3>
+          <p>Become a Full Stack Developer</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SKILLS SECTION ================= -->
+    <section class="section" id="skills">
+      <h2 class="section-title">My Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <h3>HTML</h3>
+          <p>Beginner</p>
+        </div>
+        <div class="skill-card">
+          <h3>CSS</h3>
+          <p>Beginner</p>
+        </div>
+        <div class="skill-card">
+          <h3>JavaScript</h3>
+          <p>Learning</p>
+        </div>
+        <div class="skill-card">
+          <h3>Git &amp; GitHub</h3>
+          <p>Learning</p>
+        </div>
+        <div class="skill-card">
+          <h3>Responsive Design</h3>
+          <p>Beginner</p>
+        </div>
+        <div class="skill-card">
+          <h3>C Programming</h3>
+          <p>Learning</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PROJECTS SECTION ================= -->
+    <section class="section" id="projects">
+      <h2 class="section-title">My Projects</h2>
+      <div class="projects-grid">
+
+        <article class="project-card">
+          <div class="project-icon">&lt;/&gt;</div>
+          <h3>Project 1 - Personal Webpage</h3>
+          <p>A simple HTML &amp; CSS webpage introducing myself, built in Lab 2 using headings, lists, images and links.</p>
+          <span class="tag">HTML</span> <span class="tag">CSS</span>
+        </article>
+
+        <article class="project-card">
+          <div class="project-icon">&#9881;</div>
+          <h3>Project 2 - Responsive Portfolio</h3>
+          <p>This portfolio website, upgraded in Lab 3 with Flexbox, Grid, animations and a fully responsive layout.</p>
+          <span class="tag">Flexbox</span> <span class="tag">Grid</span> <span class="tag">Responsive</span>
+        </article>
+
+        <article class="project-card">
+          <div class="project-icon">&#9998;</div>
+          <h3>Project 3 - Contact Form</h3>
+          <p>A neat and simple contact form with styled input fields and a hover button, used on this website.</p>
+          <span class="tag">Forms</span> <span class="tag">CSS</span>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ================= CONTACT SECTION ================= -->
+    <section class="section" id="contact">
+      <h2 class="section-title">Contact Me</h2>
+      <form class="contact-form" action="#" method="post">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+        <label for="message">Message:</label>
+        <textarea id="message" name="message" rows="4" placeholder="Write your message" required></textarea>
+
+        <button type="submit" class="btn btn-full">Send</button>
+      </form>
+    </section>
+
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <p>&copy; 2026 Poorvi Badgujar. All rights reserved.</p>
+  </footer>
+
+  <!-- Floating back to top button -->
+  <a href="#top" class="back-to-top">&#8593; Back to Top</a>
+
+</body>
+</html>
